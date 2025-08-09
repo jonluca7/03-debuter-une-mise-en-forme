@@ -1,0 +1,71 @@
+
+/* Mise en forme génerale de mon site */
+
+body{
+    font-family: arial, Verdana, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    font-weight: normal;
+    font-stretch: normal;
+    background-color: antiquewhite;
+    color:black;
+    margin: 0;    
+}
+
+/* Fin mise en forme génerale de mon site */
+
+/* Début mise en forme titre principal h1 */
+
+h1{
+    font-family: cursive, sans-serif;
+    font-size: 1.8em;
+    color: darkcyan;
+    border:5px double red;
+    width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0.6em;
+}
+
+/* Fin mise en forme titre principal h1 */
+
+/* Début mise en forme contenu de la page */
+
+#corps-page{
+    border: 2px solid black;
+    margin: 30px 20px;
+    padding: 10px;
+    
+}
+
+.titre-paragraphe{
+   font-size: 1.2em ;
+   border-left:1px solid blue;
+   border-bottom:1px solid blue;
+   border-bottom-left-radius: 10px;
+   padding-left: 10px;
+   padding-bottom: 3px;    
+}
+
+.paragraphe{text-align: justify;}
+
+ mark{background-color: yellowgreen;}
+.bold-red{font-weight:bold; color: red;}
+.italic-violet{font-style:italic; color:violet}
+
+/* Fin mise en forme contenu de la page */
+
+/* Début mise en forme Footer */
+
+footer{
+    font-size: 0.7em;
+    margin-left: 50px;
+    color:rgba(0, 0, 0, 0.5)
+}
+
+footer:hover{
+    font-size: 1em;
+    color:rgba(0, 0, 0, 1)
+}
+
+/* Fin mise en forme Footer */
